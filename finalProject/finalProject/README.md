@@ -2,8 +2,6 @@
 
 An [Expo](https://expo.dev) app built with Expo Router and Firebase.
 
-**Web4 link:** [TODO: add link here](https://example.com)
-
 ## Get started
 
 1. Install dependencies
